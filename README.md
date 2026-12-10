@@ -1,46 +1,12 @@
-![Snap! Logo](src/snap_logo_sm.png)
-# Snap<em>!</em> Build Your Own Blocks
+# GvSnap 
 
-[https://snap.berkeley.edu][snap]
+A Snap_!_ fork that aims to be a cool mod.
 
-**[Try Snap<em>!</em> Now](https://snap.berkeley.edu/snap/)**
-
-a visual, blocks based programming language
-inspired by Scratch
-
-written by Jens Mönig and Brian Harvey
+Snap was originally written by Jens Mönig and Brian Harvey
 jens@moenig.org, bh@cs.berkeley.edu
 
-## Snap<em>!</em> Community
-
-This repository contains the source code for Snap<em>!</em> IDE. If you have
-questions about using Snap<em>!</em>, please check out [the Snap! Forum][forum].
-
-We also maintain an active community at [snap.berkeley.edu][snap],
-where you can save and share your own projects. You can also
-[check out the code][snapcloud], if you're curious.
-
-[snap]: https://snap.berkeley.edu
-[snapcloud]: https://github.com/snap-cloud/snapCloud
-[forum]: https://forum.snap.berkeley.edu
-
 ## Security
-
-If you have security concerns, please do not post them publicly.
-Please reach out to us at [contact@snap.berkeley.edu](mailto:contact@snap.berkeley.edu).
-
-## Documentation
-
-The definitive source of how to use Snap! is the [Snap! Manual][manual].
-
-* [API.md](docs/API.md) describes the API for modifying the Snap! interface.
-* [Extensions.md](docs/Extensions.md) describes the basic interface for building JavaScript extensions for Snap!
-* [Migrating.md](docs/Migrating.md) gives guidance for older extensions to migrate to Morphic 2 and Snap! v6.
-* [Offline.md](docs/Offline.md) has instructions for running Snap! as a progressive web application.
-
-[manual]: https://docs.snap.berkeley.edu/
-
-_Please read the [Contribution Guidelines](docs/CONTRIBUTING.md) before making an issue or pull request. Thanks!_
+If you have security concerns, please post them on the Security tab.
 
 ## License
 Copyright (C) 2008-2026 by Jens Mönig and Brian Harvey
