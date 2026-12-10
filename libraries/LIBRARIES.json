@@ -3121,36 +3121,6 @@
     }
   },
   {
-    "fileName": "microworlds/fancy-text-morphs.xml",
-    "name": "(EDC) Fancy Text",
-    "description": "Text formatting and basic fraction support for SAY and THINK blocks.",
-    "searchData": [
-      "fancy think _ size: _ max width: _ max height: _ color: _ in my _ for _ seconds",
-      "fancy think _ size: _ max width: _ max height: _ color: _ in my _",
-      "fancy say _ size: _ max width: _ max height: _ color: _ in my _ for _ seconds",
-      "fancy say _ size: _ max width: _ max height: _ color: _ in my _",
-      "fancy text costume _ size: _ max width: _ color: _ align: _ font: _"
-    ],
-    "categories": [
-      "looks"
-    ],
-    "translations": {
-    }
-  },
-  {
-    "fileName": "microworlds/fancy-text.xml",
-    "name": "(EDC) Fancy Stage Writing",
-    "description": "Text formatting and basic fraction support for writing on stage.",
-    "searchData": [
-      "write on stage text _ size: _ font: _ align: _ x: _ y: _ color: _"
-    ],
-    "categories": [
-      "pen"
-    ],
-    "translations": {
-    }
-  },
-  {
     "fileName": "microworlds/microworld.xml",
     "name": "(EDC) Microworld",
     "description": "Customize the display of the Snap! UI to create a microworld programming environment.",
