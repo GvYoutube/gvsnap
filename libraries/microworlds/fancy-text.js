@@ -1,3 +1,8 @@
+var jsAllowed = Process.prototype.enableJS
+	if (!jsAllowed) {
+        throw new Error('WARNING!\nIt is NOT reccomended to use this library\nas it has a critical XSS vulnerebility.\nIf you\'\re really sure,\nenabled JavaScript extensions to use this library.'.');
+    }
+
 var prefix = 'ft_';
 
 
